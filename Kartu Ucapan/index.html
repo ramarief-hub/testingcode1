@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Special Letter for Yanti 🧸</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Wadah Efek Hujan Emoji & Dekorasi Mengapung -->
+    <div class="emoji-rain-container" id="emoji-rain"></div>
+    <div class="floating-bg">
+        <div class="cloud c1">☁️</div>
+        <div class="cloud c2">☁️</div>
+        <div class="star s1">⭐</div>
+        <div class="star s2">✨</div>
+    </div>
+
+    <!-- WIDGET MUSIK VINYL ADVANCED -->
+    <div class="music-player" onclick="toggleMusic()">
+        <div class="vinyl-disk" id="vinyl">
+            <div class="vinyl-center"></div>
+        </div>
+        <div class="music-meta">
+            <div class="ticker-wrap">
+                <div class="ticker" id="music-title">Click to play "Diri" 🎵</div>
+            </div>
+            <span class="artist">Tulus</span>
+        </div>
+    </div>
+
+    <!-- AREA UTAMA WEBPAGE -->
+    <div class="main-container">
+        <div class="status-bubble" id="status-text">Surat apa yah ini... 💌</div>
+
+        <!-- STRUKTUR AMPLOP INTERAKTIF -->
+        <div class="envelope-box" id="envelope" onclick="openEnvelope()">
+            
+            <!-- Beruang Lucu di Pojok Kanan Atas -->
+            <div class="bear-avatar" id="bear">🧸</div>
+
+            <!-- Segel Hati -->
+            <div class="heart-seal" id="seal">💖</div>
+
+            <!-- Komponen Amplop -->
+            <div class="envelope-flap"></div>
+            <div class="envelope-body"></div>
+            <div class="envelope-front shadow"></div>
+
+            <!-- KERTAS SURAT (DENGAN TAB INTERAKTIF) -->
+            <div class="letter shadow" id="letter" onclick="stopPropagation(event)">
+                
+                <!-- Navigasi Menu di Dalam Surat -->
+                <div class="letter-nav">
+                    <button class="tab-btn active" onclick="switchTab('surat')">💌 Surat</button>
+                    <button class="tab-btn" onclick="switchTab('kapsul')">💊 Kapsul</button>
+                    <button class="tab-btn" onclick="switchTab('hadiah')">🎁 Hadiah</button>
+                </div>
+
+                <!-- Konten Tab 1: Surat Utama -->
+                <div id="content-surat" class="tab-content active">
+                    <h3>Dear Yanti.. 🤍</h3>
+                    <div class="typewriter-text" id="typewriter"></div>
+                </div>
+
+                <!-- Konten Tab 2: Kapsul Alasan (Acak) -->
+                <div id="content-kapsul" class="tab-content">
+                    <h3>Capsule of Reasons 💊</h3>
+                    <p class="instruction">Klik tombol di bawah untuk melihat alasan kenapa kamu tetap berharga terlepas dari hasil UTBK.</p>
+                    <div class="capsule-display" id="capsule-text">Buka satu kapsul semangatmu... ✨</div>
+                    <button class="action-btn" onclick="triggerCapsule()">Buka Kapsul 🔮</button>
+                </div>
+
+                <!-- Konten Tab 3: Virtual Gift -->
+                <div id="content-hadiah" class="tab-content">
+                    <h3>Virtual Treatment 🍦</h3>
+                    <p>Kamu sudah berjuang luar biasa kerja keras. Skor utbk endak menentukan masa depanmu. Terima hadiah kecil ini ya!</p>
+                    <div class="gift-box" id="gift-reward" onclick="claimGift()">
+                        <div class="gift-box-icon">🎁</div>
+                        <p id="gift-status">Klik Kotak untuk Buka Kado</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- AUDIO SOURCE (Maliq & D'Essentials) -->
+    <audio id="bg-audio" loop>
+        <source src="Tulus-Diri.mp3" type="audio/mp3">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
